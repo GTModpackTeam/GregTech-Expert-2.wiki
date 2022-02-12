@@ -1,1 +1,1 @@
-Welcome to the gregtech-expert-2 wiki!
+Welcome to the Gregtech Expert 2 wiki!
