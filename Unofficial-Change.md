@@ -1,4 +1,4 @@
-# Stone Rod
+# Stone Rod(Bug Patch)
 * There was no recipe, so I added one.
 
 ![image](https://user-images.githubusercontent.com/11691836/153695893-f18bea8d-b1c7-47c5-af9c-16d64892c583.png)
